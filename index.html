@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%23090A0B%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2228%22%20height%3D%2228%22%20fill%3D%22none%22%20stroke%3D%22%23F2F3F5%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%229.5%22%20cy%3D%2222%22%20r%3D%223%22%20fill%3D%22%23F2F3F5%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%229.5%22%20r%3D%223%22%20fill%3D%22%23F2F3F5%22%2F%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2221.5%22%20r%3D%223.3%22%20fill%3D%22%23FF4D00%22%2F%3E%3Cpath%20d%3D%22M11.2%2019.4%2014.4%2012.4M18.6%2012.2%2021.2%2018.6%22%20fill%3D%22none%22%20stroke%3D%22%23F2F3F5%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E">
 <title>FLYGRAPH — Local, Append-Only Graph Instrument</title>
 <style>
 :root,[data-theme=dark]{
@@ -67,7 +68,7 @@ header{position:sticky;top:0;z-index:40;background:var(--hdr);border-bottom:2px 
 .rocker button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
 
 /* hero top */
-.hero-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:36px;align-items:end;padding:24px 0 18px}
+.hero-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:36px;align-items:end;padding-top:24px;padding-bottom:18px}
 .eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .led{display:inline-block;width:7px;height:7px;background:var(--orange)}
 .led.teal{background:var(--teal)}
@@ -300,7 +301,7 @@ footer{padding:28px 0 40px;background:var(--recess)}
 @media (max-width:960px){
   .wrap{padding:0 20px}
   .navlinks,.ver-plate{display:none}
-  .hero-head{grid-template-columns:1fr;gap:18px;padding:20px 0 16px}
+  .hero-head{grid-template-columns:1fr;gap:18px;padding-top:20px;padding-bottom:16px}
   h1{font-size:38px}
   .rack-rail{flex-direction:column}
   .rail-id{padding:10px 14px;border-bottom:1px solid var(--rule);flex-wrap:wrap;gap:8px}
